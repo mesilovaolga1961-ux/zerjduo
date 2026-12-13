@@ -1,0 +1,32 @@
+export const lessons = [
+  // A1
+  { id: 'alphabet', title: 'Алфавит и звуки', titleDe: 'Alphabet und Aussprache', description: 'Немецкий алфавит, гласные, согласные, умлауты ä ö ü, лигатура ß и правила ударения.', icon: '🔤', level: 'A1', xp: 40, topics: ['Алфавит (26 букв)', 'Гласные: a, e, i, o, u', 'Согласные и диграфы ch, sch, ck', 'Умлауты: ä, ö, ü', 'Lигатура ß (Eszett)', 'Правила ударения'] },
+  { id: 'greetings', title: 'Приветствия и прощания', titleDe: 'Begrüßung und Verabschiedung', description: 'Как поздороваться, представиться, попрощаться и выразить вежливость.', icon: '👋', level: 'A1', xp: 45, topics: ['Приветствия: Hallo, Guten Tag, Guten Morgen', 'Представление: Ich heiße...', 'Прощание: Tschüss, Auf Wiedersehen', 'Вежливость: Bitte, Danke, Entschuldigung'] },
+  { id: 'pronouns-sein', title: 'Местоимения и глагол sein', titleDe: 'Personalpronomen und das Verb sein', description: 'Личные местоимения в Nominativ и спряжение глагола sein (быть).', icon: '👤', level: 'A1', xp: 50, topics: ['Местоимения: ich, du, er, sie, es, wir, ihr, Sie', 'Глагол sein: bin, bist, ist, sind, seid', 'Базовые предложения', 'Отрицание nicht'] },
+  { id: 'numbers-1', title: 'Числа 0–20', titleDe: 'Zahlen 0 bis 20', description: 'Счёт от нуля до двадцати, базовые цифры и цена в евро.', icon: '🔢', level: 'A1', xp: 40, topics: ['0–20', 'Цена: Wie viel kostet...?', 'Евро: Euro und Cent'] },
+  { id: 'numbers-2', title: 'Числа 21–1000', titleDe: 'Zahlen 21 bis 1000', description: 'Счёт от двадцати до тысячи, порядковые числительные и даты.', icon: '🔢', level: 'A1', xp: 50, topics: ['21–99 (einundzwanzig...)', 'Сотни: hundert', 'Тысячи: tausend', 'Порядковые: erst, zweit, dritt', 'Даты: den ersten Januar'] },
+  { id: 'family', title: 'Семья и люди', titleDe: 'Familie und Menschen', description: 'Члены семьи, родственные связи, описание внешности и характера.', icon: '👨‍👩‍👧‍👦', level: 'A1', xp: 55, topics: ['Члены семьи: Vater, Mutter, Bruder...', 'Притяжательные артикли: mein, dein, sein', 'Описание человека', 'Характеристики'] },
+  { id: 'articles', title: 'Артикли и род существительных', titleDe: 'Artikel und Genus', description: 'Определённый (der/die/das) и неопределённый (ein/eine) артикли.', icon: '📝', level: 'A1', xp: 60, topics: ['Der, die, das', 'Ein, eine', 'Род существительных', 'Правила определения рода'] },
+  { id: 'haben', title: 'Глагол haben', titleDe: 'Das Verb haben', description: 'Спряжение глагола haben (иметь), притяжательные артикли.', icon: '✋', level: 'A1', xp: 55, topics: ['Спряжение: habe, hast, hat, haben, habt', 'Haben = иметь', 'Притяжательные артикли', 'Наличие: Ich habe einen Bruder'] },
+  { id: 'food', title: 'Еда и напитки', titleDe: 'Essen und Trinken', description: 'Продукты, блюда, заказ в кафе, ресторане и магазине.', icon: '🍎', level: 'A1', xp: 60, topics: ['Продукты: Brot, Käse, Wasser...', 'Заказ в кафе', 'В кафе: Ich möchte...', 'Ресторан и меню'] },
+  { id: 'time', title: 'Время и даты', titleDe: 'Uhrzeit und Datum', description: 'Как сказать время, дни недели, месяцы, времена года и даты.', icon: '🕒', level: 'A1', xp: 50, topics: ['Время: Wie spät ist es?', 'Дни недели: Montag...', 'Месяцы: Januar...', 'Времена года'] },
+  // A2
+  { id: 'cases', title: 'Падежи Nominativ и Akkusativ', titleDe: 'Nominativ und Akkusativ', description: 'Подлежащее и прямое дополнение, артикли в Nominativ и Akkusativ.', icon: '🧩', level: 'A2', xp: 75, topics: ['Nominativ: кто? что?', 'Akkusativ: кого? что?', 'Der → den, ein → einen', 'Глаголы с Akkusativ'] },
+  { id: 'dativ', title: 'Падеж Dativ', titleDe: 'Dativ', description: 'Дательный падеж, глаголы с Dativ, артикли в Dativ.', icon: '🎁', level: 'A2', xp: 80, topics: ['Dativ: кому? чему?', 'Der → dem, ein → einem', 'Глаголы с Dativ: geben, helfen', 'Предлоги с Dativ'] },
+  { id: 'modal', title: 'Модальные глаголы', titleDe: 'Modalverben', description: 'Können, müssen, wollen, sollen, dürfen, mögen — спряжение и употребление.', icon: '✨', level: 'A2', xp: 70, topics: ['Können: уметь, мочь', 'Müssen: должны', 'Wollen: хотеть', 'Dürfen: разрешено', 'Sollen: должны (совет)', 'Mögen: нравиться'] },
+  { id: 'perfekt', title: 'Прошедшее время Perfekt', titleDe: 'Perfekt', description: 'Перфект с haben и sein, неправильные причастия II, разговор о прошлом.', icon: '🕰️', level: 'A2', xp: 85, topics: ['Perfekt mit haben', 'Perfekt mit sein', 'Partizip II правильных глаголов', 'Неправильные причастия', 'Beispiele aus dem Alltag'] },
+  { id: 'preterit', title: 'Прошедшее время Präteritum', titleDe: 'Präteritum', description: 'Прошедшее время в письменной речи: war, hatte, machte, ging.', icon: '📜', level: 'A2', xp: 80, topics: ['Präteritum глаголов sein и haben', 'Регулярные глаголы: machte, lernte', 'Неправильные: ging, sagte, nahm', 'Когда использовать Präteritum'] },
+  { id: 'prepositions', title: 'Предлоги с падежами', titleDe: 'Präpositionen mit Kasus', description: 'Предлоги с Akkusativ, Dativ и Wechselpräpositionen.', icon: '📍', level: 'A2', xp: 85, topics: ['Akkusativ: durch, für, gegen, ohne, um', 'Dativ: aus, bei, mit, nach, seit, von, zu', 'Wechselpräpositionen: an, auf, in...', 'Bewegung vs. статика'] },
+  { id: 'konjunktiv', title: 'Конъюнктив II (условное)', titleDe: 'Konjunktiv II', description: 'Условные предложения, würde + Infinitiv, könnten, sollten.', icon: '💡', level: 'B1', xp: 100, topics: ['Würde + Infinitiv', 'Könnte: мог бы', 'Sollte: следовало бы', 'Bedingungssätze: Wenn... would...'] },
+  { id: 'relative', title: 'Относительные предложения', titleDe: 'Relativsätze', description: 'Расширение предложений с относительными местоимениями.', icon: '📋', level: 'B1', xp: 95, topics: ['Der, die, das (относительные)', 'Wo, wann', 'Mit dem...', 'Примеры'] },
+  { id: 'connectors', title: 'Связки и порядок слов', titleDe: 'Konjunktionen und Satzbau', description: 'Союзы, порядок слов в главном и придаточном предложении.', icon: '🔗', level: 'B1', xp: 90, topics: ['und, aber, oder, denn, sondern', 'weil, dass, wenn', 'V2-правило', 'Порядок слов в придаточном'] },
+  { id: 'vocab-b1', title: 'Расширенный словарь B1', titleDe: 'Erweitertes Vokabular B1', description: 'Работа, путешествия, технологии, экология — словарь уровня B1.', icon: '📚', level: 'B1', xp: 100, topics: ['Arbeit und Beruf', 'Reisen und Ferien', 'Technik und Internet', 'Umwelt und Natur'] },
+]
+
+export function getLessonById(id) {
+  return lessons.find(l => l.id === id)
+}
+
+export function getLessonsByLevel(level) {
+  return lessons.filter(l => l.level === level)
+}
