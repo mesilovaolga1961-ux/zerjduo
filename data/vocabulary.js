@@ -1,0 +1,217 @@
+export const vocabulary = [
+  // GREETINGS
+  { id: 'g1', article: '', word: 'Hallo', translation: 'Привет', example: 'Hallo, wie geht es dir?', exampleTranslation: 'Привет, как дела?', category: 'greetings', level: 'A1', pronunciation: '[халло]' },
+  { id: 'g2', article: '', word: 'Guten Morgen', translation: 'Доброе утро', example: 'Guten Morgen, Herr Müller!', exampleTranslation: 'Доброе утро, господин Мюллер!', category: 'greetings', level: 'A1', pronunciation: '[гутен морген]' },
+  { id: 'g3', article: '', word: 'Guten Tag', translation: 'Добрый день', example: 'Guten Tag, kann ich Ihnen helfen?', exampleTranslation: 'Добрый день, могу я вам помочь?', category: 'greetings', level: 'A1', pronunciation: '[гутен так]' },
+  { id: 'g4', article: '', word: 'Tschüss', translation: 'Пока', example: 'Tschüss, bis morgen!', exampleTranslation: 'Пока, до завтра!', category: 'greetings', level: 'A1', pronunciation: '[тюс]' },
+  { id: 'g5', article: '', word: 'Auf Wiedersehen', translation: 'До свидания', example: 'Auf Wiedersehen, bis bald!', exampleTranslation: 'До свидания, скоро увидимся!', category: 'greetings', level: 'A1', pronunciation: '[ауф видерзен]' },
+  { id: 'g6', article: '', word: 'Bitte', translation: 'Пожалуйста', example: 'Ein Wasser, bitte.', exampleTranslation: 'Одну воду, пожалуйста.', category: 'greetings', level: 'A1', pronunciation: '[битте]' },
+  { id: 'g7', article: '', word: 'Danke', translation: 'Спасибо', example: 'Danke für deine Hilfe!', exampleTranslation: 'Спасибо за твою помощь!', category: 'greetings', level: 'A1', pronunciation: '[данке]' },
+  { id: 'g8', article: '', word: 'Entschuldigung', translation: 'Извините', example: 'Entschuldigung, wo ist der Bahnhof?', exampleTranslation: 'Извините, где вокзал?', category: 'greetings', level: 'A1', pronunciation: '[энтшульдигунг]' },
+
+  // FAMILY
+  { id: 'f1', article: 'der', word: 'Vater', translation: 'Отец', example: 'Mein Vater ist Arzt.', exampleTranslation: 'Мой отец врач.', category: 'family', level: 'A1', pronunciation: '[фатер]' },
+  { id: 'f2', article: 'die', word: 'Mutter', translation: 'Мать', example: 'Meine Mutter kocht gern.', exampleTranslation: 'Моя мать любит готовить.', category: 'family', level: 'A1', pronunciation: '[муттер]' },
+  { id: 'f3', article: 'der', word: 'Bruder', translation: 'Брат', example: 'Ich habe einen jüngeren Bruder.', exampleTranslation: 'У меня есть младший брат.', category: 'family', level: 'A1', pronunciation: '[брюдер]' },
+  { id: 'f4', article: 'die', word: 'Schwester', translation: 'Сестра', example: 'Meine Schwester studiert Medizin.', exampleTranslation: 'Моя сестра учится на медика.', category: 'family', level: 'A1', pronunciation: '[швестер]' },
+  { id: 'f5', article: 'der', word: 'Sohn', translation: 'Сын', example: 'Der Sohn ist fünf Jahre alt.', exampleTranslation: 'Сыну пять лет.', category: 'family', level: 'A1', pronunciation: '[зон]' },
+  { id: 'f6', article: 'die', word: 'Tochter', translation: 'Дочь', example: 'Die Tochter geht in die Schule.', exampleTranslation: 'Дочь ходит в школу.', category: 'family', level: 'A1', pronunciation: '[тохтер]' },
+  { id: 'f7', article: 'die', word: 'Familie', translation: 'Семья', example: 'Meine Familie wohnt in Berlin.', exampleTranslation: 'Моя семья живёт в Берлине.', category: 'family', level: 'A1', pronunciation: '[фамилие]' },
+  { id: 'f8', article: 'die', word: 'Großeltern', translation: 'Дедушка и бабушка', example: 'Meine Großeltern kommen aus Russland.', exampleTranslation: 'Мои дедушка и бабушка из России.', category: 'family', level: 'A1', pronunciation: '[грозэльтерн]' },
+
+  // FOOD
+  { id: 'fo1', article: 'der', word: 'Apfel', translation: 'Яблоко', example: 'Ich esse einen Apfel.', exampleTranslation: 'Я ем яблоко.', category: 'food', level: 'A1', pronunciation: '[апфель]' },
+  { id: 'fo2', article: 'der', word: 'Käse', translation: 'Сыр', example: 'Der Käse ist sehr lecker.', exampleTranslation: 'Сыр очень вкусный.', category: 'food', level: 'A1', pronunciation: '[кэзэ]' },
+  { id: 'fo3', article: 'das', word: 'Brot', translation: 'Хлеб', example: 'Ich kaufe frisches Brot.', exampleTranslation: 'Я покупаю свежий хлеб.', category: 'food', level: 'A1', pronunciation: '[брат]' },
+  { id: 'fo4', article: 'das', word: 'Wasser', translation: 'Вода', example: 'Ein Glas Wasser, bitte.', exampleTranslation: 'Стакан воды, пожалуйста.', category: 'food', level: 'A1', pronunciation: '[вассер]' },
+  { id: 'fo5', article: 'der', word: 'Kaffee', translation: 'Кофе', example: 'Möchtest du einen Kaffee?', exampleTranslation: 'Хочешь кофе?', category: 'food', level: 'A1', pronunciation: '[кафе]' },
+  { id: 'fo6', article: 'der', word: 'Fisch', translation: 'Рыба', example: 'Fisch ist gesund.', exampleTranslation: 'Рыба полезна.', category: 'food', level: 'A1', pronunciation: '[фиш]' },
+  { id: 'fo7', article: 'die', word: 'Milch', translation: 'Молоко', example: 'Ich trinke morgens Milch.', exampleTranslation: 'Я пью молоко утром.', category: 'food', level: 'A1', pronunciation: '[мильх]' },
+  { id: 'fo8', article: 'das', word: 'Gemüse', translation: 'Овощи', example: 'Gemüse ist wichtig für die Gesundheit.', exampleTranslation: 'Овощи важны для здоровья.', category: 'food', level: 'A1', pronunciation: '[гемюзэ]' },
+
+  // NUMBERS
+  { id: 'n1', article: '', word: 'null', translation: 'Ноль', example: 'Null Uhr.', exampleTranslation: 'Ноль часов.', category: 'numbers', level: 'A1', pronunciation: '[нулль]' },
+  { id: 'n2', article: '', word: 'eins', translation: 'Один', example: 'Ich habe eins.', exampleTranslation: 'У меня один.', category: 'numbers', level: 'A1', pronunciation: '[айнс]' },
+  { id: 'n3', article: '', word: 'zwei', translation: 'Два', example: 'Zwei Kaffee, bitte.', exampleTranslation: 'Два кофе, пожалуйста.', category: 'numbers', level: 'A1', pronunciation: '[цвай]' },
+  { id: 'n4', article: '', word: 'drei', translation: 'Три', example: 'Drei Bücher.', exampleTranslation: 'Три книги.', category: 'numbers', level: 'A1', pronunciation: '[драй]' },
+  { id: 'n5', article: '', word: 'vier', translation: 'Четыре', example: 'Vier Jahreszeiten.', exampleTranslation: 'Четыре времени года.', category: 'numbers', level: 'A1', pronunciation: '[фир]' },
+  { id: 'n6', article: '', word: 'fünf', translation: 'Пять', example: 'Fünf Euro, bitte.', exampleTranslation: 'Пять евро, пожалуйста.', category: 'numbers', level: 'A1', pronunciation: '[фюнф]' },
+  { id: 'n7', article: '', word: 'sechs', translation: 'Шесть', example: 'Sechs Studenten.', exampleTranslation: 'Шесть студентов.', category: 'numbers', level: 'A1', pronunciation: '[зекс]' },
+  { id: 'n8', article: '', word: 'sieben', translation: 'Семь', example: 'Sieben Tage in der Woche.', exampleTranslation: 'Семь дней в неделе.', category: 'numbers', level: 'A1', pronunciation: '[зибен]' },
+  { id: 'n9', article: '', word: 'acht', translation: 'Восемь', example: 'Acht Stunden Schlaf.', exampleTranslation: 'Восемь часов сна.', category: 'numbers', level: 'A1', pronunciation: '[ахт]' },
+  { id: 'n10', article: '', word: 'neun', translation: 'Девять', example: 'Neun Monate.', exampleTranslation: 'Девять месяцев.', category: 'numbers', level: 'A1', pronunciation: '[нойн]' },
+  { id: 'n11', article: '', word: 'zehn', translation: 'Десять', example: 'Zehn Finger.', exampleTranslation: 'Десять пальцев.', category: 'numbers', level: 'A1', pronunciation: '[цен]' },
+  { id: 'n12', article: '', word: 'zwanzig', translation: 'Двадцать', example: 'Ich bin zwanzig Jahre alt.', exampleTranslation: 'Мне двадцать лет.', category: 'numbers', level: 'A1', pronunciation: '[цванциг]' },
+
+  // TIME
+  { id: 't1', article: '', word: 'jetzt', translation: 'Сейчас', example: 'Jetzt ist es Zeit.', exampleTranslation: 'Сейчас время.', category: 'time', level: 'A1', pronunciation: '[йетцт]' },
+  { id: 't2', article: '', word: 'heute', translation: 'Сегодня', example: 'Heute ist Montag.', exampleTranslation: 'Сегодня понедельник.', category: 'time', level: 'A1', pronunciation: '[хойтэ]' },
+  { id: 't3', article: '', word: 'morgen', translation: 'Завтра', example: 'Morgen fahren wir nach Berlin.', exampleTranslation: 'Завтра мы едем в Берлин.', category: 'time', level: 'A1', pronunciation: '[морген]' },
+  { id: 't4', article: '', word: 'gestern', translation: 'Вчера', example: 'Gestern war ich krank.', exampleTranslation: 'Вчера я был болен.', category: 'time', level: 'A1', pronunciation: '[гестерн]' },
+  { id: 't5', article: 'das', word: 'Wochenende', translation: 'Выходные', example: 'Am Wochenende bleibe ich zu Hause.', exampleTranslation: 'На выходных я остаюсь дома.', category: 'time', level: 'A1', pronunciation: '[вокенэндэ]' },
+  { id: 't6', article: 'die', word: 'Woche', translation: 'Неделя', example: 'Eine Woche hat sieben Tage.', exampleTranslation: 'В неделе семь дней.', category: 'time', level: 'A1', pronunciation: '[вокэ]' },
+  { id: 't7', article: 'der', word: 'Monat', translation: 'Месяц', example: 'Der Monat hat 30 Tage.', exampleTranslation: 'В месяце 30 дней.', category: 'time', level: 'A1', pronunciation: '[монат]' },
+  { id: 't8', article: 'das', word: 'Jahr', translation: 'Год', example: 'Ein Jahr hat zwölf Monate.', exampleTranslation: 'В году двенадцать месяцев.', category: 'time', level: 'A1', pronunciation: '[яр]' },
+
+  // ADJECTIVES
+  { id: 'a1', article: '', word: 'groß', translation: 'Большой, высокий', example: 'Das Haus ist groß.', exampleTranslation: 'Дом большой.', category: 'adjectives', level: 'A1', pronunciation: '[грос]' },
+  { id: 'a2', article: '', word: 'klein', translation: 'Маленький', example: 'Die Katze ist klein.', exampleTranslation: 'Кошка маленькая.', category: 'adjectives', level: 'A1', pronunciation: '[клайн]' },
+  { id: 'a3', article: '', word: 'gut', translation: 'Хороший', example: 'Das Essen ist gut.', exampleTranslation: 'Еда хорошая.', category: 'adjectives', level: 'A1', pronunciation: '[гут]' },
+  { id: 'a4', article: '', word: 'schlecht', translation: 'Плохой', example: 'Das Wetter ist schlecht.', exampleTranslation: 'Погода плохая.', category: 'adjectives', level: 'A1', pronunciation: '[шлехт]' },
+  { id: 'a5', article: '', word: 'neu', translation: 'Новый', example: 'Ich habe ein neues Auto.', exampleTranslation: 'У меня новая машина.', category: 'adjectives', level: 'A1', pronunciation: '[ной]' },
+  { id: 'a6', article: '', word: 'alt', translation: 'Старый', example: 'Der alte Mann liest.', exampleTranslation: 'Старый человек читает.', category: 'adjectives', level: 'A1', pronunciation: '[альт]' },
+  { id: 'a7', article: '', word: 'schön', translation: 'Красивый', example: 'Die Stadt ist schön.', exampleTranslation: 'Город красивый.', category: 'adjectives', level: 'A1', pronunciation: '[шён]' },
+  { id: 'a8', article: '', word: 'wichtig', translation: 'Важный', example: 'Das ist sehr wichtig.', exampleTranslation: 'Это очень важно.', category: 'adjectives', level: 'A2', pronunciation: '[вихтиг]' },
+
+  // VERBS
+  { id: 'v1', article: '', word: 'sein', translation: 'Быть', example: 'Ich bin Student.', exampleTranslation: 'Я студент.', category: 'verbs', level: 'A1', pronunciation: '[зайн]' },
+  { id: 'v2', article: '', word: 'haben', translation: 'Иметь', example: 'Ich habe einen Bruder.', exampleTranslation: 'У меня есть брат.', category: 'verbs', level: 'A1', pronunciation: '[хабен]' },
+  { id: 'v3', article: '', word: 'werden', translation: 'Становиться', example: 'Ich werde müde.', exampleTranslation: 'Я устаю.', category: 'verbs', level: 'A1', pronunciation: '[верден]' },
+  { id: 'v4', article: '', word: 'lernen', translation: 'Учить(ся)', example: 'Ich lerne Deutsch.', exampleTranslation: 'Я учу немецкий.', category: 'verbs', level: 'A1', pronunciation: '[лернен]' },
+  { id: 'v5', article: '', word: 'arbeiten', translation: 'Работать', example: 'Er arbeitet in Berlin.', exampleTranslation: 'Он работает в Берлине.', category: 'verbs', level: 'A1', pronunciation: '[арбайтен]' },
+  { id: 'v6', article: '', word: 'kommen', translation: 'Приходить', example: 'Wann kommst du?', exampleTranslation: 'Когда ты придёшь?', category: 'verbs', level: 'A1', pronunciation: '[коммен]' },
+  { id: 'v7', article: '', word: 'gehen', translation: 'Идти', example: 'Ich gehe in die Schule.', exampleTranslation: 'Я иду в школу.', category: 'verbs', level: 'A1', pronunciation: '[гехен]' },
+  { id: 'v8', article: '', word: 'essen', translation: 'Есть', example: 'Ich esse Brot.', exampleTranslation: 'Я ем хлеб.', category: 'verbs', level: 'A1', pronunciation: '[эссен]' },
+  { id: 'v9', article: '', word: 'trinken', translation: 'Пить', example: 'Er trinkt Wasser.', exampleTranslation: 'Он пьёт воду.', category: 'verbs', level: 'A1', pronunciation: '[тринкен]' },
+  { id: 'v10', article: '', word: 'sprechen', translation: 'Говорить', example: 'Ich spreche Deutsch.', exampleTranslation: 'Я говорю по-немецки.', category: 'verbs', level: 'A1', pronunciation: '[шпрехен]' },
+  { id: 'v11', article: '', word: 'schreiben', translation: 'Писать', example: 'Er schrief einen Brief.', exampleTranslation: 'Он писал письмо.', category: 'verbs', level: 'A1', pronunciation: '[шрайбен]' },
+  { id: 'v12', article: '', word: 'lesen', translation: 'Читать', example: 'Ich lese ein Buch.', exampleTranslation: 'Я читаю книгу.', category: 'verbs', level: 'A1', pronunciation: '[лезен]' },
+
+  // MODAL
+  { id: 'm1', article: '', word: 'können', translation: 'Уметь, мочь', example: 'Ich kann Deutsch sprechen.', exampleTranslation: 'Я могу говорить по-немецки.', category: 'modal', level: 'A2', pronunciation: '[кённен]' },
+  { id: 'm2', article: '', word: 'müssen', translation: 'Должен(а)', example: 'Ich muss lernen.', exampleTranslation: 'Я должен учиться.', category: 'modal', level: 'A2', pronunciation: '[мюссен]' },
+  { id: 'm3', article: '', word: 'wollen', translation: 'Хотеть', example: 'Ich will nach Deutschland.', exampleTranslation: 'Я хочу в Германию.', category: 'modal', level: 'A2', pronunciation: '[воллен]' },
+  { id: 'm4', article: '', word: 'dürfen', translation: 'Можно, разрешено', example: 'Darf ich rauchen?', exampleTranslation: 'Можно мне курить?', category: 'modal', level: 'A2', pronunciation: '[дюрфен]' },
+  { id: 'm5', article: '', word: 'sollen', translation: 'Должен (совет)', example: 'Du sollst ruhen.', exampleTranslation: 'Тебе следует отдохнуть.', category: 'modal', level: 'A2', pronunciation: '[золлен]' },
+  { id: 'm6', article: '', word: 'mögen', translation: 'Нравиться', example: 'Ich mag Schokolade.', exampleTranslation: 'Мне нравится шоколад.', category: 'modal', level: 'A2', pronunciation: '[мёген]' },
+
+  // PREPOSITIONS
+  { id: 'p1', article: '', word: 'in', translation: 'В, на', example: 'Ich wohne in Berlin.', exampleTranslation: 'Я живу в Берлине.', category: 'prepositions', level: 'A2', pronunciation: '[ин]' },
+  { id: 'p2', article: '', word: 'auf', translation: 'На, на поверхности', example: 'Das Buch liegt auf dem Tisch.', exampleTranslation: 'Книга лежит на столе.', category: 'prepositions', level: 'A2', pronunciation: '[ауф]' },
+  { id: 'p3', article: '', word: 'mit', translation: 'С', example: 'Ich fahre mit dem Zug.', exampleTranslation: 'Я еду на поезде.', category: 'prepositions', level: 'A2', pronunciation: '[мит]' },
+  { id: 'p4', article: '', word: 'für', translation: 'Для', example: 'Ein Geschenk für dich.', exampleTranslation: 'Подарок для тебя.', category: 'prepositions', level: 'A2', pronunciation: '[фюр]' },
+  { id: 'p5', article: '', word: 'ohne', translation: 'Без', example: 'Kaffee ohne Zucker.', exampleTranslation: 'Кофе без сахара.', category: 'prepositions', level: 'A2', pronunciation: '[онэ]' },
+  { id: 'p6', article: '', word: 'gegen', translation: 'Против', example: 'Das Medikament gegen Kopfschmerzen.', exampleTranslation: 'Лекарство от головной боли.', category: 'prepositions', level: 'A2', pronunciation: '[геген]' },
+
+  // COLORS
+  { id: 'c1', article: '', word: 'rot', translation: 'Красный', example: 'Die Ampel ist rot.', exampleTranslation: 'Светофор красный.', category: 'colors', level: 'A1', pronunciation: '[рот]' },
+  { id: 'c2', article: '', word: 'blau', translation: 'Синий', example: 'Der Himmel ist blau.', exampleTranslation: 'Небо синее.', category: 'colors', level: 'A1', pronunciation: '[блау]' },
+  { id: 'c3', article: '', word: 'grün', translation: 'Зелёный', example: 'Das Gras ist grün.', exampleTranslation: 'Трава зелёная.', category: 'colors', level: 'A1', pronunciation: '[грун]' },
+  { id: 'c4', article: '', word: 'gelb', translation: 'Жёлтый', example: 'Die Sonne ist gelb.', exampleTranslation: 'Солнце жёлтое.', category: 'colors', level: 'A1', pronunciation: '[гельб]' },
+  { id: 'c5', article: '', word: 'schwarz', translation: 'Чёрный', example: 'Mein Auto ist schwarz.', exampleTranslation: 'Моя машина чёрная.', category: 'colors', level: 'A1', pronunciation: '[шварц]' },
+  { id: 'c6', article: '', word: 'weiß', translation: 'Белый', example: 'Der Schnee ist weiß.', exampleTranslation: 'Снег белый.', category: 'colors', level: 'A1', pronunciation: '[вайс]' },
+  { id: 'c7', article: '', word: 'braun', translation: 'Коричневый', example: 'Das Brot ist braun.', exampleTranslation: 'Хлеб коричневый.', category: 'colors', level: 'A1', pronunciation: '[браун]' },
+  { id: 'c8', article: '', word: 'orange', translation: 'Оранжевый', example: 'Die Orange ist orange.', exampleTranslation: 'Апельсин оранжевый.', category: 'colors', level: 'A1', pronunciation: '[оранже]' },
+
+  // BODY
+  { id: 'b1', article: 'der', word: 'Kopf', translation: 'Голова', example: 'Mein Kopf tut weh.', exampleTranslation: 'У меня болит голова.', category: 'body', level: 'A1', pronunciation: '[копф]' },
+  { id: 'b2', article: 'das', word: 'Auge', translation: 'Глаз', example: 'Meine Augen sind blau.', exampleTranslation: 'Мои глаза голубые.', category: 'body', level: 'A1', pronunciation: '[аугэ]' },
+  { id: 'b3', article: 'das', word: 'Ohr', translation: 'Ухо', example: 'Ich höre mit den Ohren.', exampleTranslation: 'Я слышу ушами.', category: 'body', level: 'A1', pronunciation: '[ор]' },
+  { id: 'b4', article: 'die', word: 'Hand', translation: 'Рука (кисть)', example: 'Waschen Sie die Hände!', exampleTranslation: 'Мойте руки!', category: 'body', level: 'A1', pronunciation: '[ханд]' },
+  { id: 'b5', article: 'der', word: 'Fuß', translation: 'Ступня', example: 'Mein Fuß tut weh.', exampleTranslation: 'У меня болит ступня.', category: 'body', level: 'A1', pronunciation: '[фус]' },
+  { id: 'b6', article: 'das', word: 'Bein', translation: 'Нога', example: 'Mein Bein schmerzt.', exampleTranslation: 'Моя нога болит.', category: 'body', level: 'A1', pronunciation: '[байн]' },
+  { id: 'b7', article: 'der', word: 'Magen', translation: 'Желудок', example: 'Mein Magen tut weh.', exampleTranslation: 'У меня болит желудок.', category: 'body', level: 'A2', pronunciation: '[маген]' },
+  { id: 'b8', article: 'die', word: 'Zahn', translation: 'Зуб', example: 'Mein Zahn tut weh.', exampleTranslation: 'У меня болит зуб.', category: 'body', level: 'A2', pronunciation: '[цан]' },
+
+  // CLOTHING
+  { id: 'cl1', article: 'das', word: 'Hemd', translation: 'Рубашка', example: 'Das Hemd ist weiß.', exampleTranslation: 'Рубашка белая.', category: 'clothing', level: 'A1', pronunciation: '[хемд]' },
+  { id: 'cl2', article: 'die', word: 'Hose', translation: 'Брюки', example: 'Die Hose ist lang.', exampleTranslation: 'Брюки длинные.', category: 'clothing', level: 'A1', pronunciation: '[хозэ]' },
+  { id: 'cl3', article: 'das', word: 'Kleid', translation: 'Платье', example: 'Das Kleid ist schön.', exampleTranslation: 'Платье красивое.', category: 'clothing', level: 'A1', pronunciation: '[клайд]' },
+  { id: 'cl4', article: 'der', word: 'Schuh', translation: 'Туфля, ботинок', example: 'Die Schuhe sind neu.', exampleTranslation: 'Туфли новые.', category: 'clothing', level: 'A1', pronunciation: '[шу]' },
+  { id: 'cl5', article: 'die', word: 'Jacke', translation: 'Куртка', example: 'Die Jacke ist warm.', exampleTranslation: 'Куртка тёплая.', category: 'clothing', level: 'A1', pronunciation: '[якэ]' },
+  { id: 'cl6', article: 'der', word: 'Mantel', translation: 'Пальто', example: 'Der Mantel ist teuer.', exampleTranslation: 'Пальто дорогое.', category: 'clothing', level: 'A2', pronunciation: '[мантель]' },
+  { id: 'cl7', article: 'die', word: 'Mütze', translation: 'Шапка', example: 'Die Mütze ist rot.', exampleTranslation: 'Шапка красная.', category: 'clothing', level: 'A1', pronunciation: '[мютцэ]' },
+  { id: 'cl8', article: 'das', word: 'T-Shirt', translation: 'Футболка', example: 'Das T-Shirt ist bequem.', exampleTranslation: 'Футболка удобная.', category: 'clothing', level: 'A1', pronunciation: '[ти-шерт]' },
+
+  // CITY
+  { id: 'ci1', article: 'die', word: 'Straße', translation: 'Улица', example: 'Diese Straße ist breit.', exampleTranslation: 'Эта улица широкая.', category: 'city', level: 'A1', pronunciation: '[штрассе]' },
+  { id: 'ci2', article: 'das', word: 'Gebäude', translation: 'Здание', example: 'Das Gebäude ist alt.', exampleTranslation: 'Здание старое.', category: 'city', level: 'A2', pronunciation: '[гебойдэ]' },
+  { id: 'ci3', article: 'die', word: 'Brücke', translation: 'Мост', example: 'Die Brücke ist über den Fluss.', exampleTranslation: 'Мост через реку.', category: 'city', level: 'A2', pronunciation: '[брюкэ]' },
+  { id: 'ci4', article: 'der', word: 'Park', translation: 'Парк', example: 'Ich gehe im Park spazieren.', exampleTranslation: 'Я гуляю в парке.', category: 'city', level: 'A1', pronunciation: '[парк]' },
+  { id: 'ci5', article: 'das', word: 'Restaurant', translation: 'Ресторан', example: 'Das Restaurant ist gemütlich.', exampleTranslation: 'Ресторан уютный.', category: 'city', level: 'A1', pronunciation: '[ресторан]' },
+  { id: 'ci6', article: 'die', word: 'Apotheke', translation: 'Аптека', example: 'Die Apotheke ist gegenüber.', exampleTranslation: 'Аптека напротив.', category: 'city', level: 'A1', pronunciation: '[апотекэ]' },
+  { id: 'ci7', article: 'der', word: 'Bahnhof', translation: 'Вокзал', example: 'Der Bahnhof ist nah.', exampleTranslation: 'Вокзал рядом.', category: 'city', level: 'A1', pronunciation: '[бахнхоф]' },
+  { id: 'ci8', article: 'die', word: 'Schule', translation: 'Школа', example: 'Die Schule ist groß.', exampleTranslation: 'Школа большая.', category: 'city', level: 'A1', pronunciation: '[шуле]' },
+
+  // NATURE
+  { id: 'na1', article: 'der', word: 'Baum', translation: 'Дерево', example: 'Der Baum ist hoch.', exampleTranslation: 'Дерево высокое.', category: 'nature', level: 'A1', pronunciation: '[баум]' },
+  { id: 'na2', article: 'die', word: 'Blume', translation: 'Цветок', example: 'Die Blume ist schön.', exampleTranslation: 'Цветок красивый.', category: 'nature', level: 'A1', pronunciation: '[блумэ]' },
+  { id: 'na3', article: 'der', word: 'Fluss', translation: 'Река', example: 'Der Fluss ist tief.', exampleTranslation: 'Река глубокая.', category: 'nature', level: 'A1', pronunciation: '[флюс]' },
+  { id: 'na4', article: 'der', word: 'Berg', translation: 'Гора', example: 'Der Berg ist hoch.', exampleTranslation: 'Гора высокая.', category: 'nature', level: 'A1', pronunciation: '[берг]' },
+  { id: 'na5', article: 'der', word: 'Himmel', translation: 'Небо', example: 'Der Himmel ist blau.', exampleTranslation: 'Небо голубое.', category: 'nature', level: 'A1', pronunciation: '[химмель]' },
+  { id: 'na6', article: 'die', word: 'Sonne', translation: 'Солнце', example: 'Die Sonne scheint.', exampleTranslation: 'Солнце светит.', category: 'nature', level: 'A1', pronunciation: '[зонэ]' },
+  { id: 'na7', article: 'der', word: 'Mond', translation: 'Луна', example: 'Der Mond ist voll.', exampleTranslation: 'Луна полная.', category: 'nature', level: 'A1', pronunciation: '[мод]' },
+  { id: 'na8', article: 'der', word: 'Stern', translation: 'Звезда', example: 'Die Sterne leuchten.', exampleTranslation: 'Звёзды светят.', category: 'nature', level: 'A1', pronunciation: '[штерн]' },
+
+  // EMOTIONS
+  { id: 'e1', article: '', word: 'glücklich', translation: 'Счастливый', example: 'Ich bin glücklich.', exampleTranslation: 'Я счастлив.', category: 'emotions', level: 'A1', pronunciation: '[глюклик]' },
+  { id: 'e2', article: '', word: 'traurig', translation: 'Грустный', example: 'Sie ist traurig.', exampleTranslation: 'Она грустная.', category: 'emotions', level: 'A1', pronunciation: '[трауриг]' },
+  { id: 'e3', article: '', word: 'müde', translation: 'Усталый', example: 'Ich bin müde.', exampleTranslation: 'Я устал.', category: 'emotions', level: 'A1', pronunciation: '[мюдэ]' },
+  { id: 'e4', article: '', word: 'hungrig', translation: 'Голодный', example: 'Ich bin hungrig.', exampleTranslation: 'Я голодный.', category: 'emotions', level: 'A1', pronunciation: '[хунгриг]' },
+  { id: 'e5', article: '', word: 'durstig', translation: 'Жаждущий', example: 'Ich bin durstig.', exampleTranslation: 'Я хочу пить.', category: 'emotions', level: 'A1', pronunciation: '[дурстиг]' },
+  { id: 'e6', article: '', word: 'krank', translation: 'Больной', example: 'Ich bin krank.', exampleTranslation: 'Я болен.', category: 'emotions', level: 'A1', pronunciation: '[кранк]' },
+  { id: 'e7', article: '', word: 'gesund', translation: 'Здоровый', example: 'Ich bin gesund.', exampleTranslation: 'Я здоров.', category: 'emotions', level: 'A1', pronunciation: '[гезунд]' },
+  { id: 'e8', article: '', word: 'aufgeregt', translation: 'Возбуждённый, взволнованный', example: 'Ich bin aufgeregt.', exampleTranslation: 'Я взволнован.', category: 'emotions', level: 'A2', pronunciation: '[ауфгерегт]' },
+
+  // ANIMALS
+  { id: 'an1', article: 'der', word: 'Hund', translation: 'Собака', example: 'Der Hund bellt.', exampleTranslation: 'Собака лает.', category: 'animals', level: 'A1', pronunciation: '[хунд]' },
+  { id: 'an2', article: 'die', word: 'Katze', translation: 'Кошка', example: 'Die Katze schläft.', exampleTranslation: 'Кошка спит.', category: 'animals', level: 'A1', pronunciation: '[катцэ]' },
+  { id: 'an3', article: 'der', word: 'Vogel', translation: 'Птица', example: 'Der Vogel singt.', exampleTranslation: 'Птица поёт.', category: 'animals', level: 'A1', pronunciation: '[фогель]' },
+  { id: 'an4', article: 'das', word: 'Pferd', translation: 'Лошадь', example: 'Das Pferd läuft schnell.', exampleTranslation: 'Лошадь бежит быстро.', category: 'animals', level: 'A1', pronunciation: '[пферт]' },
+  { id: 'an5', article: 'die', word: 'Kuh', translation: 'Корова', example: 'Die Kuh gibt Milch.', exampleTranslation: 'Корова даёт молоко.', category: 'animals', level: 'A1', pronunciation: '[ку]' },
+  { id: 'an6', article: 'das', word: 'Schaf', translation: 'Овца', example: 'Das Schaf ist weiß.', exampleTranslation: 'Овца белая.', category: 'animals', level: 'A1', pronunciation: '[шаф]' },
+  { id: 'an7', article: 'die', word: 'Ente', translation: 'Утка', example: 'Die Ente schwimmt.', exampleTranslation: 'Утка плавает.', category: 'animals', level: 'A1', pronunciation: '[энтэ]' },
+  { id: 'an8', article: 'das', word: 'Kaninchen', translation: 'Кролик', example: 'Das Kaninchen frisst Karotten.', exampleTranslation: 'Кролик ест морковку.', category: 'animals', level: 'A2', pronunciation: '[канинхен]' },
+
+  // PROFESSIONS
+  { id: 'pr1', article: 'der', word: 'Arzt', translation: 'Врач', example: 'Der Arzt hilft Patienten.', exampleTranslation: 'Врач помогает пациентам.', category: 'professions', level: 'A1', pronunciation: '[арцт]' },
+  { id: 'pr2', article: 'die', word: 'Lehrerin', translation: 'Учительница', example: 'Die Lehrerin erklärt die Grammatik.', exampleTranslation: 'Учительница объясняет грамматику.', category: 'professions', level: 'A1', pronunciation: '[лерин]' },
+  { id: 'pr3', article: 'der', word: 'Ingenieur', translation: 'Инженер', example: 'Mein Vater ist Ingenieur.', exampleTranslation: 'Мой отец инженер.', category: 'professions', level: 'A2', pronunciation: '[инженюр]' },
+  { id: 'pr4', article: 'die', word: 'Köchin', translation: 'Повар (жен.)', example: 'Die Köchin kocht gut.', exampleTranslation: 'Повар (жен.) хорошо готовит.', category: 'professions', level: 'A2', pronunciation: '[кёхин]' },
+  { id: 'pr5', article: 'der', word: 'Verkäufer', translation: 'Продавец', example: 'Der Verkäufer ist freundlich.', exampleTranslation: 'Продавец дружелюбный.', category: 'professions', level: 'A2', pronunciation: '[фэркёйфер]' },
+  { id: 'pr6', article: 'die', word: 'Krankenschwester', translation: 'Медсестра', example: 'Die Krankenschwester hilft.', exampleTranslation: 'Медсестра помогает.', category: 'professions', level: 'A2', pronunciation: '[кранкеншвэстэр]' },
+  { id: 'pr7', article: 'der', word: 'Polizist', translation: 'Полицейский', example: 'Der Polizist kontrolliert.', exampleTranslation: 'Полицейский проверяет.', category: 'professions', level: 'A2', pronunciation: '[полицист]' },
+  { id: 'pr8', article: 'die', word: 'Friseurin', translation: 'Парикмахер (жен.)', example: 'Die Friseurin schneidet Haare.', exampleTranslation: 'Парикмахер (жен.) стрижёт волосы.', category: 'professions', level: 'A2', pronunciation: '[фризёрин]' },
+
+  // WEATHER
+  { id: 'w1', article: 'das', word: 'Wetter', translation: 'Погода', example: 'Das Wetter ist schön.', exampleTranslation: 'Погода красивая.', category: 'weather', level: 'A1', pronunciation: '[ветэр]' },
+  { id: 'w2', article: 'der', word: 'Regen', translation: 'Дождь', example: 'Es regnet.', exampleTranslation: 'Идёт дождь.', category: 'weather', level: 'A1', pronunciation: '[реген]' },
+  { id: 'w3', article: 'der', word: 'Schnee', translation: 'Снег', example: 'Es schneit.', exampleTranslation: 'Идёт снег.', category: 'weather', level: 'A1', pronunciation: '[шнэ]' },
+  { id: 'w4', article: 'der', word: 'Wind', translation: 'Ветер', example: 'Der Wind weht stark.', exampleTranslation: 'Ветер дует сильно.', category: 'weather', level: 'A1', pronunciation: '[винд]' },
+  { id: 'w5', article: 'das', word: 'Gewitter', translation: 'Гроза', example: 'Das Gewitter kommt.', exampleTranslation: 'Приближается гроза.', category: 'weather', level: 'A2', pronunciation: '[гевитэр]' },
+  { id: 'w6', article: 'der', word: 'Nebel', translation: 'Туман', example: 'Der Nebel ist dicht.', exampleTranslation: 'Туман густой.', category: 'weather', level: 'A2', pronunciation: '[небель]' },
+  { id: 'w7', article: 'die', word: 'Hitze', translation: 'Жара', example: 'Die Hitze ist unerträglich.', exampleTranslation: 'Жара невыносимая.', category: 'weather', level: 'A2', pronunciation: '[хитцэ]' },
+  { id: 'w8', article: 'die', word: 'Kälte', translation: 'Холод', example: 'Die Kälte ist angenehm.', exampleTranslation: 'Холод приятный.', category: 'weather', level: 'A2', pronunciation: '[кельтэ]' },
+
+  // KITCHEN
+  { id: 'k1', article: 'der', word: 'Tisch', translation: 'Стол', example: 'Das Buch liegt auf dem Tisch.', exampleTranslation: 'Книга лежит на столе.', category: 'kitchen', level: 'A1', pronunciation: '[тиш]' },
+  { id: 'k2', article: 'der', word: 'Stuhl', translation: 'Стул', example: 'Der Stuhl ist bequem.', exampleTranslation: 'Стул удобный.', category: 'kitchen', level: 'A1', pronunciation: '[штуль]' },
+  { id: 'k3', article: 'das', word: 'Fenster', translation: 'Окно', example: 'Das Fenster ist offen.', exampleTranslation: 'Окно открыто.', category: 'kitchen', level: 'A1', pronunciation: '[фенстер]' },
+  { id: 'k4', article: 'die', word: 'Tür', translation: 'Дверь', example: 'Die Tür ist zu.', exampleTranslation: 'Дверь закрыта.', category: 'kitchen', level: 'A1', pronunciation: '[тир]' },
+  { id: 'k5', article: 'das', word: 'Bett', translation: 'Кровать', example: 'Das Bett ist weich.', exampleTranslation: 'Кровать мягкая.', category: 'kitchen', level: 'A1', pronunciation: '[бет]' },
+  { id: 'k6', article: 'die', word: 'Lampe', translation: 'Лампа', example: 'Die Lampe leuchtet.', exampleTranslation: 'Лампа светит.', category: 'kitchen', level: 'A1', pronunciation: '[лампэ]' },
+  { id: 'k7', article: 'der', word: 'Spiegel', translation: 'Зеркало', example: 'Der Spiegel ist groß.', exampleTranslation: 'Зеркало большое.', category: 'kitchen', level: 'A2', pronunciation: '[шпигель]' },
+  { id: 'k8', article: 'die', word: 'Waschmaschine', translation: 'Стиральная машина', example: 'Die Waschmaschine funktioniert nicht.', exampleTranslation: 'Стиральная машина не работает.', category: 'kitchen', level: 'A2', pronunciation: '[вашмашинэ]' },
+]
+
+export const categories = [
+  { id: 'greetings', name: 'Приветствия', icon: '👋' },
+  { id: 'family', name: 'Семья', icon: '👨‍👩‍👧‍👦' },
+  { id: 'food', name: 'Еда и напитки', icon: '🍎' },
+  { id: 'numbers', name: 'Числа', icon: '🔢' },
+  { id: 'time', name: 'Время', icon: '🕒' },
+  { id: 'adjectives', name: 'Прилагательные', icon: '✨' },
+  { id: 'verbs', name: 'Глаголы', icon: '⚡' },
+  { id: 'modal', name: 'Модальные глаголы', icon: '🔹' },
+  { id: 'prepositions', name: 'Предлоги', icon: '📍' },
+  { id: 'colors', name: 'Цвета', icon: '🎨' },
+  { id: 'body', name: 'Части тела', icon: '🫀' },
+  { id: 'clothing', name: 'Одежда', icon: '👕' },
+  { id: 'city', name: 'Город', icon: '🏙️' },
+  { id: 'nature', name: 'Природа', icon: '🌿' },
+  { id: 'emotions', name: 'Эмоции', icon: '😊' },
+  { id: 'animals', name: 'Животные', icon: '🐾' },
+  { id: 'professions', name: 'Профессии', icon: '👷' },
+  { id: 'weather', name: 'Погода', icon: '🌤️' },
+  { id: 'kitchen', name: 'Дом и мебель', icon: '🏠' },
+]
